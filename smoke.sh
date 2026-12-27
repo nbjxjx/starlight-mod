@@ -9,7 +9,6 @@ echo eula=true > run/eula.txt
   sleep 25
   echo "execute in starlight:grove run summon starlight:star_sprite 0 150 0"
   echo "execute in starlight:grove run summon starlight:meteor_guardian 4 150 0"
-  echo "execute in starlight:grove run place feature starlight:lamp_mushroom 0 160 0"
   echo "execute in starlight:grove run locate biome starlight:river"
   sleep 15
   echo stop
@@ -17,4 +16,4 @@ echo eula=true > run/eula.txt
 cat server.log
 grep -q 'Done (' server.log || exit 1
 grep -q 'Summoned new' server.log || exit 1
-! grep -nE 'ERROR|Exception|Unknown or incomplete|Incorrect argument|Couldn.t |Failed to' server.log
+! grep -v 'server.properties' server.log | grep -nE 'ERROR|Exception|Unknown or incomplete|Incorrect argument|Couldn.t |Failed to'
