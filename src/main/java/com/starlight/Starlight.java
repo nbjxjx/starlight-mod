@@ -38,6 +38,15 @@ public class Starlight implements ModInitializer {
 	public static final Block STAR_BLOCK = block("star_block", BlockBehaviour.Properties.of().strength(5.0F).requiresCorrectToolForDrops().lightLevel(s -> 10));
 	public static final Block STAR_LAMP = block("star_lamp", BlockBehaviour.Properties.of().strength(0.5F).lightLevel(s -> 15));
 
+	public static final Block RIVER_PEBBLES = block("river_pebbles", BlockBehaviour.Properties.of().strength(0.6F));
+	public static final Block REED = block("reed", BlockBehaviour.Properties.of().instabreak().noCollision().noOcclusion());
+	public static final Item ZONGZI = item("zongzi", Item::new, new Item.Properties().food(
+			new FoodProperties.Builder().nutrition(8).saturationModifier(0.8F).build()));
+	public static final Item STRAW_HAT = item("straw_hat", Item::new, new Item.Properties()
+			.humanoidArmor(ArmorMaterials.LEATHER, ArmorType.HELMET).durability(ArmorType.HELMET.getDurability(10)));
+	public static final Item PORPOISE_EGG = item("finless_porpoise_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(ModEntities.FINLESS_PORPOISE));
+	public static final Item STURGEON_EGG = item("chinese_sturgeon_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(ModEntities.CHINESE_STURGEON));
+
 	public static final Item STAR_DUST = item("star_dust", Item::new, new Item.Properties());
 	public static final Item STAR_INGOT = item("star_ingot", Item::new, new Item.Properties().rarity(Rarity.RARE));
 	public static final Item STAR_KEY = item("star_key", Item::new, new Item.Properties().stacksTo(1)
@@ -88,6 +97,12 @@ public class Starlight implements ModInitializer {
 				.displayItems((params, output) -> {
 					output.accept(STAR_SPRITE_EGG);
 					output.accept(METEOR_GUARDIAN_EGG);
+					output.accept(RIVER_PEBBLES);
+					output.accept(REED);
+					output.accept(ZONGZI);
+					output.accept(STRAW_HAT);
+					output.accept(PORPOISE_EGG);
+					output.accept(STURGEON_EGG);
 					output.accept(STAR_ORE);
 					output.accept(STAR_BLOCK);
 					output.accept(STAR_LAMP);

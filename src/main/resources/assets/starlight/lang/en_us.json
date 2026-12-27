@@ -25,5 +25,14 @@
  "entity.starlight.star_sprite": "星灵",
  "entity.starlight.meteor_guardian": "陨星守卫",
  "item.starlight.star_sprite_spawn_egg": "星灵刷怪蛋",
- "item.starlight.meteor_guardian_spawn_egg": "陨星守卫刷怪蛋"
+ "item.starlight.meteor_guardian_spawn_egg": "陨星守卫刷怪蛋",
+ "block.starlight.river_pebbles": "河卵石",
+ "block.starlight.reed": "芦苇",
+ "item.starlight.zongzi": "苇叶粽",
+ "item.starlight.straw_hat": "蓑笠",
+ "entity.starlight.finless_porpoise": "长江江豚",
+ "entity.starlight.chinese_sturgeon": "中华鲟",
+ "item.starlight.finless_porpoise_spawn_egg": "长江江豚刷怪蛋",
+ "item.starlight.chinese_sturgeon_spawn_egg": "中华鲟刷怪蛋",
+ "biome.minecraft.river": "长江"
 }

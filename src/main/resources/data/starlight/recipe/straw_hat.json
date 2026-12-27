@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "RRR",
+  "R R"
+ ],
+ "key": {
+  "R": "starlight:reed"
+ },
+ "result": {
+  "id": "starlight:straw_hat",
+  "count": 1
+ }
+}

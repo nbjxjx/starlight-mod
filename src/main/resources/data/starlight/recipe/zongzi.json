@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "RRR",
+  "RWR",
+  "RRR"
+ ],
+ "key": {
+  "R": "starlight:reed",
+  "W": "minecraft:wheat"
+ },
+ "result": {
+  "id": "starlight:zongzi",
+  "count": 2
+ }
+}
