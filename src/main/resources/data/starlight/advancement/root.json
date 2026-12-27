@@ -1,0 +1,29 @@
+{
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "starlight:star_key"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "starlight:star_key"
+  },
+  "title": {
+   "translate": "adv.root",
+   "fallback": "星辉林地"
+  },
+  "description": {
+   "translate": "adv.root.d",
+   "fallback": "合成星门钥石：紫水晶碎片、荧石粉和指南针"
+  },
+  "frame": "task",
+  "background": "minecraft:gui/advancements/backgrounds/stone"
+ }
+}

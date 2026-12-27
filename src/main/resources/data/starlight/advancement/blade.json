@@ -1,0 +1,29 @@
+{
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "starlight:star_sword"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "starlight:star_sword"
+  },
+  "title": {
+   "translate": "adv.blade",
+   "fallback": "以星铸剑"
+  },
+  "description": {
+   "translate": "adv.blade.d",
+   "fallback": "合成星辉之刃"
+  },
+  "frame": "goal"
+ },
+ "parent": "starlight:dust"
+}

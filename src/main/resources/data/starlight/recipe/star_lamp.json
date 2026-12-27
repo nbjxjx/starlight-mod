@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " A ",
+  "ADA",
+  " A "
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "D": "starlight:star_dust"
+ },
+ "result": {
+  "id": "starlight:star_lamp",
+  "count": 2
+ }
+}

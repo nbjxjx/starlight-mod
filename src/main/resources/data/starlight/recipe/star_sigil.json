@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DAD",
+  "ACA",
+  "DAD"
+ ],
+ "key": {
+  "D": "starlight:star_dust",
+  "A": "minecraft:amethyst_shard",
+  "C": "minecraft:clock"
+ },
+ "result": {
+  "id": "starlight:star_sigil",
+  "count": 1
+ }
+}

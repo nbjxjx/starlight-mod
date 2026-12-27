@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AGA",
+  "GCG",
+  "AGA"
+ ],
+ "key": {
+  "A": "minecraft:amethyst_shard",
+  "G": "minecraft:glowstone_dust",
+  "C": "minecraft:compass"
+ },
+ "result": {
+  "id": "starlight:star_key",
+  "count": 1
+ }
+}

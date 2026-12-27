@@ -1,0 +1,29 @@
+{
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "starlight:star_dust"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "starlight:star_dust"
+  },
+  "title": {
+   "translate": "adv.dust",
+   "fallback": "拾星者"
+  },
+  "description": {
+   "translate": "adv.dust.d",
+   "fallback": "在星辉界获得星屑"
+  },
+  "frame": "task"
+ },
+ "parent": "starlight:root"
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " D ",
+  "DAD",
+  " D "
+ ],
+ "key": {
+  "D": "starlight:star_dust",
+  "A": "minecraft:apple"
+ },
+ "result": {
+  "id": "starlight:star_fruit",
+  "count": 1
+ }
+}

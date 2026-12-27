@@ -1,0 +1,29 @@
+{
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "starlight:meteor_heart"
+     }
+    ]
+   }
+  }
+ },
+ "display": {
+  "icon": {
+   "id": "starlight:meteor_heart"
+  },
+  "title": {
+   "translate": "adv.heart",
+   "fallback": "陨星终结者"
+  },
+  "description": {
+   "translate": "adv.heart.d",
+   "fallback": "击败陨星守卫"
+  },
+  "frame": "challenge"
+ },
+ "parent": "starlight:dust"
+}

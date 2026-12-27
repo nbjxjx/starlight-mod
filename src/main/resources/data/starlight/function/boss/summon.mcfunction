@@ -1,0 +1,3 @@
+summon minecraft:lightning_bolt ~6 ~ ~
+summon minecraft:wither_skeleton ~6 ~1 ~ {Tags:["sl_boss"],CustomName:{text:"陨星守卫",color:"light_purple"},CustomNameVisible:1b,Glowing:1b,PersistenceRequired:1b,Health:200f,DeathLootTable:"starlight:boss",attributes:[{id:"minecraft:max_health",base:200},{id:"minecraft:attack_damage",base:8},{id:"minecraft:scale",base:1.8},{id:"minecraft:knockback_resistance",base:0.8},{id:"minecraft:movement_speed",base:0.3},{id:"minecraft:follow_range",base:48}],equipment:{mainhand:{id:"minecraft:netherite_axe",count:1}},drop_chances:{mainhand:0.0f}}
+title @a[distance=..48] title {text:"陨星守卫降临",color:"light_purple"}

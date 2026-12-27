@@ -1,0 +1,22 @@
+{
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "starlight:meteor_heart"
+    }
+   ]
+  },
+  {
+   "rolls": 8,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "starlight:star_dust"
+    }
+   ]
+  }
+ ]
+}

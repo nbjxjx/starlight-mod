@@ -1,0 +1,15 @@
+{
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:consume_item",
+   "conditions": {
+    "item": {
+     "items": "starlight:star_key"
+    }
+   }
+  }
+ },
+ "rewards": {
+  "function": "starlight:use/key"
+ }
+}
