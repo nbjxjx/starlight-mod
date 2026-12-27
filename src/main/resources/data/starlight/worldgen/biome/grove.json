@@ -33,6 +33,11 @@
        "type": "minecraft:sheep",
        "count": 3,
        "weight": 6
+      },
+      {
+       "type": "starlight:star_sprite",
+       "count": 3,
+       "weight": 12
       }
      ],
      "monster": [

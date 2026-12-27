@@ -18,6 +18,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.SpawnEggItem;
 import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
@@ -29,6 +30,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+
+import com.starlight.entity.ModEntities;
 
 public class Starlight implements ModInitializer {
 	public static final Block STAR_ORE = block("star_ore", BlockBehaviour.Properties.of().strength(3.0F).requiresCorrectToolForDrops().lightLevel(s -> 7));
@@ -53,6 +56,9 @@ public class Starlight implements ModInitializer {
 			.component(DataComponents.CONSUMABLE, use(2.5F)));
 	public static final Item METEOR_HEART = item("meteor_heart", Item::new, new Item.Properties().rarity(Rarity.EPIC));
 
+	public static final Item STAR_SPRITE_EGG = item("star_sprite_spawn_egg", SpawnEggItem::new, new Item.Properties().spawns(ModEntities.STAR_SPRITE));
+	public static final Item METEOR_GUARDIAN_EGG = item("meteor_guardian_spawn_egg", SpawnEggItem::new, new Item.Properties().spawns(ModEntities.METEOR_GUARDIAN));
+
 	private static Identifier id(String name) {
 		return Identifier.fromNamespaceAndPath("starlight", name);
 	}
@@ -75,10 +81,13 @@ public class Starlight implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModEntities.initialize();
 		CreativeModeTab tab = FabricCreativeModeTab.builder()
 				.icon(() -> new ItemStack(STAR_SWORD))
 				.title(Component.translatable("creativeTab.starlight"))
 				.displayItems((params, output) -> {
+					output.accept(STAR_SPRITE_EGG);
+					output.accept(METEOR_GUARDIAN_EGG);
 					output.accept(STAR_ORE);
 					output.accept(STAR_BLOCK);
 					output.accept(STAR_LAMP);

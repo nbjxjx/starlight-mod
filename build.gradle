@@ -79,3 +79,7 @@ publishing {
 		// retrieving dependencies.
 	}
 }
+
+tasks.named("runServer") {
+	standardInput = System.in
+}

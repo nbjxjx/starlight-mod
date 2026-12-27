@@ -21,5 +21,9 @@
  "block.starlight.star_ore": "星辉矿石",
  "block.starlight.star_block": "星辉块",
  "block.starlight.star_lamp": "星辉灯",
- "creativeTab.starlight": "星辉林地"
+ "creativeTab.starlight": "星辉林地",
+ "entity.starlight.star_sprite": "星灵",
+ "entity.starlight.meteor_guardian": "陨星守卫",
+ "item.starlight.star_sprite_spawn_egg": "星灵刷怪蛋",
+ "item.starlight.meteor_guardian_spawn_egg": "陨星守卫刷怪蛋"
 }

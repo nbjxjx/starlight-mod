@@ -28,3 +28,5 @@ jobs:
         with:
           name: Artifacts
           path: build/libs/
+      - name: server smoke test
+        run: sh smoke.sh

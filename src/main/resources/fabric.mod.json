@@ -9,6 +9,9 @@
  "entrypoints": {
   "main": [
    "com.starlight.Starlight"
+  ],
+  "client": [
+   "com.starlight.client.StarlightClient"
   ]
  },
  "depends": {
