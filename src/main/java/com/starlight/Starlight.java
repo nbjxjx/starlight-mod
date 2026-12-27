@@ -56,8 +56,8 @@ public class Starlight implements ModInitializer {
 			.component(DataComponents.CONSUMABLE, use(2.5F)));
 	public static final Item METEOR_HEART = item("meteor_heart", Item::new, new Item.Properties().rarity(Rarity.EPIC));
 
-	public static final Item STAR_SPRITE_EGG = item("star_sprite_spawn_egg", SpawnEggItem::new, new Item.Properties().spawns(ModEntities.STAR_SPRITE));
-	public static final Item METEOR_GUARDIAN_EGG = item("meteor_guardian_spawn_egg", SpawnEggItem::new, new Item.Properties().spawns(ModEntities.METEOR_GUARDIAN));
+	public static final Item STAR_SPRITE_EGG = item("star_sprite_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(ModEntities.STAR_SPRITE));
+	public static final Item METEOR_GUARDIAN_EGG = item("meteor_guardian_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(ModEntities.METEOR_GUARDIAN));
 
 	private static Identifier id(String name) {
 		return Identifier.fromNamespaceAndPath("starlight", name);

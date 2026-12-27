@@ -1,6 +1,5 @@
 package com.starlight.client;
 
-import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.resources.Identifier;
@@ -18,7 +17,7 @@ public class StarlightClient implements ClientModInitializer {
 	public void onInitializeClient() {
 		ModelLayerRegistry.registerModelLayer(SPRITE, StarSpriteModel::create);
 		ModelLayerRegistry.registerModelLayer(GUARDIAN, MeteorGuardianModel::create);
-		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, ModEntities.STAR_SPRITE, StarSpriteRenderer::new);
-		EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, ModEntities.METEOR_GUARDIAN, MeteorGuardianRenderer::new);
+		EntityRenderers.register(ModEntities.STAR_SPRITE, StarSpriteRenderer::new);
+		EntityRenderers.register(ModEntities.METEOR_GUARDIAN, MeteorGuardianRenderer::new);
 	}
 }
